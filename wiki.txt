@@ -1,0 +1,4 @@
+Welcome to the aaronmaxdurst-site wiki!
+aaronmaxdurst.de is a website by Aaron Maximilian Durstewitz / Ahorndurst , provided by Github.
+
+history: - version 1: 29.04.2026 - version 2: 15.05.2026
