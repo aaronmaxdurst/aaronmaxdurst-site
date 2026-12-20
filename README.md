@@ -20,6 +20,7 @@ Offizielle Portfolio-Website von Aaron Maximilian Durstewitz (Ahorndurst).
 ## history
  - version 1: 29.04.2026
  - version 2: 15.05.2026
+ - Version 3: 06.11.2026
 
 ## Website
 
