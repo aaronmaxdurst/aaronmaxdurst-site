@@ -1,0 +1,281 @@
+/* version 3: 06.11.2026 */
+
+
+/* === GENERAL === */
+
+/* desktop */
+section {
+  min-height: 100vh;
+  padding: 6rem 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  section {
+    padding: 7rem 1.5rem 4rem;
+    min-height: 75vh;
+  }
+}
+
+
+/* === HEADER === */
+
+/* desktop */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1.5rem 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  z-index: 1000;
+  background: transparent;
+  transition:
+    background 0.5s,
+    box-shadow 0.5s,
+    backdrop-filter 0.5s;
+}
+header.scrolled {
+  background: color-mix(
+    in srgb,
+    var(--bg) 45%,
+    transparent
+  );
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  header,
+  header.scrolled {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 45px;
+    padding: 1.5rem 1rem;
+    box-sizing: border-box;
+    background: var(--bg);
+    backdrop-filter: none;
+    box-shadow: none;
+    transform: none;
+    border-bottom: 1px solid var(--muted);
+  }
+}
+
+/* = NAVIGATION = */
+
+
+/* desktop */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-left: auto;
+}
+nav a {
+  color: var(--muted);
+  transition:
+    color 0.3s,
+    transform 0.3s;
+}
+nav a:hover {
+  color: var(--text);
+  transform: translateY(-2px);
+}
+nav a.active {
+  color: var(--text);
+}
+
+/* mobile */
+
+@media (max-width: 768px) {
+  nav {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100vh;
+    margin: 0;
+    background: var(--bg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    z-index: 1000;
+  }
+  nav.open {
+    transform: translateX(0);
+  }
+  nav a {
+    font-size: 1.4rem;
+  }
+}
+
+
+/* === HERO === */
+
+/* desktop */
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 2rem;
+  margin-top: 200px;
+}
+.hero h2 {
+  font-size: 3rem;
+  margin-bottom: 0.8rem;
+}
+.hero p {
+  font-size: 1.6rem;
+  color: var(--muted);
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  .hero {
+    min-height: 100vh;
+    justify-content: flex-start;
+    padding: 0 2rem;
+  }
+  .hero h2 {
+    font-size: 2rem;
+    line-height: 2.6rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+}
+
+/* === ÜBER MICH === */
+
+
+/* desktop */
+#uebermich p {
+  white-space: pre-line;
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  #uebermich p {
+    font-size: 1rem;
+  }
+}
+
+/* === PROJECTS === */
+
+
+/* desktop */
+.project-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.project-card {
+  background: var(--card);
+  color: var(--text);
+  padding: 2rem;
+  border: 1px solid var(--muted);
+  border-radius: 12px;
+  cursor: pointer;
+  transition:
+    transform 0.3s,
+    background 0.3s;
+}
+
+/* === mobile === */
+@media (max-width: 768px) {
+}
+
+/* === TICKETS & EVENTS === */
+
+
+/* desktop */
+#ticketsandevents p {
+  white-space: pre-line;
+}
+#ticketsandevents a {
+  position: relative;
+  text-decoration: none;
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  #ticketsandevents p {
+    font-size: 1rem;
+  }
+  #ticketsandevents a {
+    font-size: 1rem;
+  }
+}
+
+/* === CONTACT === */
+
+
+/* desktop */
+#contact p {
+  white-space: pre-line;
+}
+#contact a {
+  position: relative;
+  text-decoration: none;
+}
+#contact a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0%;
+  height: 1px;
+  background: currentColor;
+  transition: width 0.25s ease;
+}
+#contact a:hover::after {
+  width: 100%;
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  #contact p {
+    font-size: 1rem;
+  }
+  #contact a {
+    font-size: 1rem;
+  }
+}
+
+/* === FOOTER === */
+
+
+/* desktop */
+footer {
+  text-align: center;
+  padding: 1rem;
+  color: var(--muted);
+  border-top: 1px solid var(--muted);
+}
+
+/* mobile */
+@media (max-width: 768px) {
+  footer p {
+    font-size: 1rem;
+  }
+}
